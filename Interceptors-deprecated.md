@@ -1,4 +1,4 @@
-The `interceptors` feature has been deprecated in version 0.2.0 and will be removed in, or before, version 1.0.0. This was done because the feature was a bit more complex than it had to be and only served one simple use case. The goal of this library is to simplify contexts and this feature didn't fit that goal.
+The `interceptors` feature has been deprecated in version 0.2.1 and will be removed in, or before, version 1.0.0. This was done because the feature was a bit more complex than it had to be and only served one simple use case. The goal of this library is to simplify contexts and this feature didn't fit that goal.
 
 ## Replacement
 
